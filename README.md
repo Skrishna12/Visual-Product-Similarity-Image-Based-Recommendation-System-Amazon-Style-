@@ -1,0 +1,2 @@
+# Visual-Product-Similarity-Image-Based-Recommendation-System-Amazon-Style-
+An AI-powered fashion recommendation web application that recommends visually similar apparel products using Deep Learning and Computer Vision techniques.  This project uses ResNet50 feature extraction and FAISS similarity search to generate image embeddings and retrieve similar fashion products based on visual appearance.
